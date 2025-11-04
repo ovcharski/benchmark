@@ -2,7 +2,7 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   testDir: './tests',
-  timeout: 300 * 2000,
+  timeout: 10 * 60 * 1000, // 10 minutes
   expect: {
     timeout: 10000
   },
